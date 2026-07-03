@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Выбор отдела</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f5f5f5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background:#fff;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+    text-align:center;
+    width:700px;
+}
+
+h1{
+    margin-bottom:35px;
+}
+
+button{
+    display:block;
+    width:100%;
+    margin:15px 0;
+    padding:18px;
+    font-size:17px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#0078ff;
+    color:white;
+    transition:.2s;
+}
+
+button:hover{
+    background:#005fcc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Привет! В каком отделе ты работаешь?</h1>
+
+    <button onclick="location.href='client.html'">
+        Сотрудник Клиентского Опыта (1Л, 2Л, Диспуты, Агенты, Мидл и т.д.)
+    </button>
+
+    <button onclick="location.href='support.html'">
+        Сотрудник продаж/отдела взыскания
+    </button>
+
+    <button onclick="location.href='support.html'">
+        Сотрудник Большого озона
+    </button>
+
+</div>
+
+</body>
+</html>
